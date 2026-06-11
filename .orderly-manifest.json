@@ -1,0 +1,15 @@
+{
+  "npmName": "orderly-open-chat",
+  "pluginId": "orderly-open-chat",
+  "repoUrl": "https://github.com/benyorkemedia/orderly_modules",
+  "tags": [
+    "UI",
+    "Widget",
+    "Tool"
+  ],
+  "storybookUrl": null,
+  "storybookTooltip": null,
+  "usagePrompt": "Adds a floating Orderly Open Chat widget to the desktop trading layout, with wallet-linked usernames, reactions, replies, timestamps, and a hosted realtime backend.",
+  "createdAt": "2026-06-11T15:07:20.005Z",
+  "updatedAt": "2026-06-11T15:10:01.352Z"
+}
